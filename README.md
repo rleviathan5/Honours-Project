@@ -22,6 +22,9 @@ These steps are in line with the official NS-3 documentation found here: https:/
 * ```cd scratch/```
 * copy the 'manet.cc' and 'routing-experiment.h' files to the scratch directory
 * ```../ns3 run manet.cc```
+* Optionally, you can run ```../ns3 run "manet.cc --PrintHelp``` to see all of the command line arguments
+* ```../ns3 run "manet.cc --flowMonitor=true"``` to use FlowMonitor
+* ```../ns3 run "manet.cc --protocol=OLSR"``` to change the routing protocol used from the default AODV to OLSR
 
 
 
