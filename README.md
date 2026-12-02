@@ -20,6 +20,7 @@ These steps are in line with the official NS-3 documentation found here: https:/
 * ```./ns3 build``` (this might take upwards up 5 minutes)
 * ```./test.py``` (all tests should PASS or be SKIPped, this confirms the simulator is correctly configured)
 * ```cd scratch/```
+* copy the 'manet.cc' and 'routing-experiment.h' files to the scratch directory
 * ```../ns3 run manet.cc```
 
 
